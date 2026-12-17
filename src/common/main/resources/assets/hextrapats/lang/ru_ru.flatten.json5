@@ -1,1 +1,66 @@
-{}
+{
+  hexcasting: {
+    mishap: {
+      invalid_value: {
+        "hextrapats:": {
+          veclist: "вектор или список ровно из трёх чисел",
+        },
+      },
+    },
+    "special.hextrapats:": {
+      "vec/": {
+        x: "Отражение вектора: (%s, 0, 0)",
+      },
+    },
+    action: {
+      "book.hextrapats:": {
+        "nocon/": {
+          len_neq: "Гамбит сохранения: Неравенство длин",
+          len_eq: "Гамбит сохранения: Равенство длин",
+          neq: "Гамбит сохранения: Неравенство",
+          eq: "Гамбит сохранения: Равенство",
+          less_eq: "Гамбит сохранения: Минимум II",
+          greater_eq: "Гамбит сравнения: Максимум II",
+        },
+      },
+      "hextrapats:": {
+        false_eval: "Гамбит Селены",
+        true_eval: "Гамбит Гелиоса",
+        false_halt: "Гамбит Стикса",
+        true_halt: "Гамбит Ахерона",
+        set_to_list: "Упорядоченное Преображение",
+        list_to_set: "Неупорядоченное Преображение",
+        set_remove_ret: "Гамбит удаления",
+        set_insert_ret: "Гамбит вставки",
+        stack_for_each: "Гамбит Анубиса",
+      },
+    },
+  },
+  hextrapats: {
+    page: {
+      stackmanip: {
+        dredging: "Перемещает йоту с нижней части стека на его вершину.",
+        capsizing: "Перемещает йоту с вершины стека в его нижнюю часть.",
+      },
+      meta: {
+        stack_indexed_for_each: "Похоже на $(l:patterns/hextrapats_meta#hextrapats:stack_for_each)$(action)Гамбит Анубиса/$, но дополнительно помещает в стек индекс, соответствующий каждому добавленному значению.",
+      },
+      lists: {
+        swindle: "Изменяет порядок элементов списка так же, как $(l:patterns/stackmanip#hexcasting:swizzle)$(action)Гамбит Мошенника/$ изменяет порядок элементов в стеке. Если указать отрицательный код, элементы будут переставлены в начале списка, а не в конце.",
+      },
+    },
+  },
+  "pages.hextrapats": {
+    "hextrapats_basics.title": "Хекстраординарные базовые руны",
+    "hextrapats_consts.title": "Хекстраординарные Константы",
+    "hextrapats_logic.title": "Хекстраординарная Логика",
+    "hextrapats_nocon.title": "Логика с сохранением элементов стека",
+    "hextrapats_vec_literals.title": "Векторы в рунах",
+    "hextrapats_math.title": "Хекстраординарная Математика",
+    "hextrapats_vec_math.title": "Хекстраординарная Векторная Математика",
+    "hextrapats_vecmanip.title": "Манипуляции с Вектором",
+    "hextrapats_lists.title": "Хекстраординарные списки",
+    "hextrapats_sets.title": "Операции с хеш-множествами",
+    "hextrapats_meta.title": "Хекстраординарное Мета-Исполнение",
+  },
+}
